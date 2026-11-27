@@ -1,0 +1,17 @@
+{
+  "name": "nucleoflow",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter @nucleoflow/web --filter @nucleoflow/marketing --filter @nucleoflow/api dev",
+    "dev:web": "pnpm --filter @nucleoflow/web dev",
+    "dev:marketing": "pnpm --filter @nucleoflow/marketing dev",
+    "dev:api": "pnpm --filter @nucleoflow/api dev",
+    "build": "pnpm -r --filter @nucleoflow/shared --filter @nucleoflow/database --filter @nucleoflow/api --filter @nucleoflow/web --filter @nucleoflow/marketing build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

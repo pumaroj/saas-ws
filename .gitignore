@@ -1,0 +1,46 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# builds
+dist
+.next
+out
+build
+coverage
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs / os
+logs
+*.log
+.DS_Store
+Thumbs.db
+
+# editors
+.idea
+.vscode/*
+!.vscode/extensions.json
+.cursor/
+
+# reference clones (must never live here; sibling folder only)
+saas-whatsapp-refs/
+
+# local tooling
+.turbo
+.vercel
+agent-tools/
+*.pem
+
+# large / local-only brand drafts (keep web/public assets in apps/)
+animate-logo.gif
+iconws.png
+iconwsb.png
+landing/
+cssvariables.txt
+desing-tokens.txt
