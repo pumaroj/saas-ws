@@ -20,15 +20,15 @@ export function SiteFooter() {
         </div>
         <div className="flex gap-12 text-[14px] text-graphite">
           <div className="flex flex-col gap-2">
-            <a href="/#producto" className="hover:text-ink">
+            <Link href="/#producto" className="hover:text-ink">
               Producto
-            </a>
-            <a href="/#para-quien" className="hover:text-ink">
+            </Link>
+            <Link href="/#para-quien" className="hover:text-ink">
               Para quién
-            </a>
-            <a href="/#como" className="hover:text-ink">
+            </Link>
+            <Link href="/#como" className="hover:text-ink">
               Cómo funciona
-            </a>
+            </Link>
           </div>
           <div className="flex flex-col gap-2">
             <Link href={`${appUrl}/signin`} className="hover:text-ink">
