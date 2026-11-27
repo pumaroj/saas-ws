@@ -43,7 +43,7 @@ export {
   type EvolutionCredentials,
   type InboundMessageType,
   type NormalizedInboundMessage,
-} from "./evolution";
+} from "./evolution.js";
 
 export {
   extractMetaMessageId,
@@ -67,5 +67,5 @@ export {
   type MetaMediaKind,
   type MetaPhoneNumberRow,
   type MetaStatusUpdate,
-} from "./meta-cloud";
+} from "./meta-cloud.js";
 

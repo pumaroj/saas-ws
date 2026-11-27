@@ -2,6 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
-  "buildCommand": "cd ../.. && pnpm --filter @nucleoflow/shared build && pnpm --filter @nucleoflow/web build",
+  "buildCommand": "cd ../.. && pnpm --filter @nucleoflow/shared typecheck && pnpm --filter @nucleoflow/web build",
   "regions": ["iad1"]
 }

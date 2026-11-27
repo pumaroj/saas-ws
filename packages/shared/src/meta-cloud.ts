@@ -6,7 +6,7 @@
 import type {
   InboundMessageType,
   NormalizedInboundMessage,
-} from "./evolution";
+} from "./evolution.js";
 
 export type MetaCloudCredentials = {
   accessToken: string;
@@ -531,7 +531,7 @@ export function metaMediaKindFromMime(mime: string): MetaMediaKind {
 export async function metaUploadMedia(
   creds: MetaCloudCredentials,
   input: {
-    bytes: ArrayBuffer | Uint8Array | Buffer;
+    bytes: ArrayBuffer | Uint8Array;
     mimeType: string;
     fileName: string;
   },
@@ -581,7 +581,7 @@ export async function metaSendMedia(
     caption?: string;
     mediaId?: string;
     link?: string;
-    bytes?: ArrayBuffer | Uint8Array | Buffer;
+    bytes?: ArrayBuffer | Uint8Array;
   },
 ): Promise<{ ok: true; raw: unknown; messageId: string | null } | { ok: false; error: string }> {
   const to = phoneE164.replace(/\D/g, "");
