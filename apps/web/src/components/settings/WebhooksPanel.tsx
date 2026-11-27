@@ -2,13 +2,15 @@
 
 import Button from "@/components/ui/button/Button";
 import {
-  WEBHOOK_EVENT_OPTIONS,
   createOrgWebhookAction,
   deleteOrgWebhookAction,
   rotateOrgWebhookSecretAction,
   toggleOrgWebhookAction,
-  type WebhookRow,
 } from "@/lib/webhooks/actions";
+import {
+  WEBHOOK_EVENT_OPTIONS,
+  type WebhookRow,
+} from "@/lib/webhooks/types";
 import { useRouter } from "next/navigation";
 import React, { useState, useTransition } from "react";
 

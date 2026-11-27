@@ -301,7 +301,7 @@
   }
 }
 
-//* third-party libraries CSS */
+/* third-party libraries CSS */
 .apexcharts-legend-text {
   @apply !text-gray-700 dark:!text-gray-400;
 }
